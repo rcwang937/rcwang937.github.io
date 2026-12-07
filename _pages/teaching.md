@@ -2,14 +2,11 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
-nav: true
-nav_order: 6
-calendar: true
+description:
+nav: false
+nav_order: 3
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
-
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
-
-{% include courses.liquid %}
+- **Teaching Assistant**, _Intelligence, Ethics and the Future of Innovation_, Schwarzman College, Tsinghua University (TODO: Fall 2026)
+  Supported a cohort of international scholars and helped develop course materials using AI agents.
+- **Course Grader**, _Calculus I_, New York University (Fall 2023), under Prof. Andrew Sanfratello

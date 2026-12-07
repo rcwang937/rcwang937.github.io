@@ -2,16 +2,11 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic_new.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -22,13 +17,18 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Hi 👋! I am a first-year PhD student in the Department of Computer Science and Technology at [Tsinghua University](https://www.cs.tsinghua.edu.cn/csen/). I am interested in how AI agents can understand the people they interact with. My work focuses on **social reasoning in multi-agent LLM systems** and **reinforcement learning for social agents**.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Before Tsinghua, I earned an M.S. in Computational Data Science from [CMU LTI](https://www.lti.cs.cmu.edu/), where I was fortunate to worked with [Maarten Sap](https://maartensap.com/), [Yonatan Bisk](https://yonatanbisk.com/), and [Louis-Philippe Morency](https://www.cs.cmu.edu/~morency/) on theory of mind and social intelligence in language agents. I received my B.A. in Computer Science (High Honors), working with [Davi Geiger](https://cs.nyu.edu/~geiger/) on computer vision, and my B.A. in Mathematics from [NYU Courant](https://courant.nyu.edu/dynamic/).
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+#### Research Interests
+
+- **Social intelligence in language agents:** theory of mind, information management, and privacy in multi-agent interaction
+- **Reinforcement learning for social agents:** reward design and multi-turn credit assignment
+- **Embodied and multimodal AI:** vision-language-action (VLA) models and LLM-based task planning for robots
+- **Human-robot interaction:** socially appropriate assistance, and using multimodal cues to decide when and how a robot should step in
+
+
