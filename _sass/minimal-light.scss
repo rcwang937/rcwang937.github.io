@@ -232,7 +232,8 @@ header {
 section {
   width: 860px; /* was 650px: more room for the main content (max 900px, or raise .wrapper) */
   margin-right: 45px; /* matches the space left of the photo, so both sides have equal margins */
-  font-size: 16px; /* main text size, was 16px */
+  font-size: 15px; /* main text size (sans-serif font looks larger, so 15px matches the old 16px) */
+  line-height: 1.45; /* tighter lines, was 1.5 */
   float: right;
   padding-top: 4em;
   padding-bottom: 50px;
@@ -245,6 +246,14 @@ footer {
   bottom: 30px;
   -webkit-font-smoothing: subpixel-antialiased;
   text-align: center;
+}
+
+// Tighter spacing in the main content
+section {
+  p, ul, ol { margin: 0 0 12px; } /* space after paragraphs and lists, was 20px */
+  li { margin: 0 0 2px; }         /* space between list items */
+  h2 { margin: 26px 0 10px; }     /* section headings: was 2px above, 15px below */
+  h2:first-child { margin-top: 0; }
 }
 
 // Larger sidebar: photo, name, position, email, and icons
