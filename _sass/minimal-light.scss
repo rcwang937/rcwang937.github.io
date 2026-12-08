@@ -1,25 +1,85 @@
 @import "minimal-light-variables";
 
-.robotera-entry {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin: 0 0 20px;
+.profile-name {
+  display: inline-grid;
+  vertical-align: top;
+  justify-items: center;
+  cursor: default;
+  border-radius: 4px;
 
-  p {
-    flex: 1;
-    min-width: 0;
+  > span {
+    grid-area: 1 / 1;
+    transition: opacity 160ms ease;
+  }
+
+  .profile-name-chinese {
+    opacity: 0;
+  }
+
+  &:hover,
+  &:focus {
+    .profile-name-english { opacity: 0; }
+    .profile-name-chinese { opacity: 1; }
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-name > span {
+    transition: none;
+  }
+}
+
+.education-list,
+.news-list {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 16px 24px;
+
+  dt {
+    font-weight: normal;
+    white-space: nowrap;
+  }
+
+  dd {
     margin: 0;
   }
 }
 
+.news-list {
+  row-gap: 8px;
+
+  dt {
+    font-weight: bold;
+  }
+}
+
+@media (max-width: 480px) {
+  .education-list,
+  .news-list {
+    column-gap: 12px;
+  }
+}
+
+.robotera-entry {
+  margin: 0 0 20px;
+
+  p {
+    margin: 0 0 16px;
+  }
+}
+
 .robotera-photo {
-  flex: 0 0 100px;
   margin: 0;
 
   img {
     display: block;
     width: 100%;
+    max-width: 250px;
     height: auto;
     border-radius: 8px;
   }
@@ -274,7 +334,10 @@ footer {
 
 // Larger sidebar: photo, name, position, email, and icons
 header {
-  h1 { font-size: 26px; }        /* name */
+  h1 {
+    font-size: 26px;
+    margin-bottom: 4px;
+  }
   position { font-size: 1.15rem; } /* "Ph.D. Student" */
   email { font-size: 13px; }      /* email */
   font-size: 15px;                /* "Tsinghua University" */

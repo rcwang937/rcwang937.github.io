@@ -1,5 +1,6 @@
 ---
 layout: homepage
+chinese_name: 王睿宸
 ---
 
 ## About Me
@@ -17,16 +18,27 @@ Before Tsinghua, I earned an M.S. in Computational Data Science (MCDS) from [CMU
 
 ## Education
 
-- **Tsinghua University**, Ph.D. in Computer Science and Technology, 2026 – present
-- **Carnegie Mellon University**, M.S. in Computational Data Science (MCDS), 2024 – 2026
-- **New York University**, B.A. in Computer Science (High Honors) and Mathematics, _magna cum laude_, 2020 – 2024
+<dl class="education-list">
+  <dt>2026 – present</dt>
+  <dd><strong>Tsinghua University, </strong> Department of Computer Science and Technology<br>Ph.D. in Computer Science and Technology</dd>
+  <dt>2024 – 2026</dt>
+  <dd><strong>Carnegie Mellon University, </strong> Language Technologies Institute<br>Master of Computational Data Science (MCDS)</dd>
+  <dt>2020 – 2024</dt>
+  <dd><strong>New York University, </strong> Courant Institute of Mathematical Sciences<br>B.A. in Computer Science (High Honors) and Mathematics, <em>magna cum laude</em></dd>
+</dl>
 
 ## News
 
-- **[Dec 2026]** Started as TA for _Intelligence, Ethics and the Future of Innovation_ at Schwarzman College, Tsinghua.
-- **[Sep 2026]** Started my PhD at Tsinghua University.
-- **[Jul 2026]** **SOTOPIA-ToM** was accepted to **COLM 2026**! 🎉 [[Paper]](https://openreview.net/pdf?id=OjKywMsIOh)
-- **[May 2026]** Graduated from Carnegie Mellon University (MCDS).
+<dl class="news-list">
+  <dt>[Dec 2026]</dt>
+  <dd>Started as TA for <a href="https://www.schwarzmanscholars.org/curriculum/intelligence-ethics-and-the-future-of-innovation/"><em>Intelligence, Ethics and the Future of Innovation</em></a> at Schwarzman College, Tsinghua.</dd>
+  <dt>[Sep 2026]</dt>
+  <dd>Started my PhD at Tsinghua University.</dd>
+  <dt>[Jul 2026]</dt>
+  <dd><strong>SOTOPIA-ToM</strong> was accepted to <strong>COLM 2026</strong>! 🎉 <a href="https://openreview.net/pdf?id=OjKywMsIOh">[Paper]</a></dd>
+  <dt>[May 2026]</dt>
+  <dd>Graduated from Carnegie Mellon University (MCDS).</dd>
+</dl>
 
 {% include_relative _includes/publications.md %}
 
