@@ -231,6 +231,7 @@ header {
 
 section {
   width: 860px; /* was 650px: more room for the main content (max 900px, or raise .wrapper) */
+  margin-right: 45px; /* matches the space left of the photo, so both sides have equal margins */
   font-size: 16px; /* main text size, was 16px */
   float: right;
   padding-top: 4em;
@@ -524,6 +525,7 @@ header ul {
     float: none;
     position: static;
     width: auto;
+    margin-right: 0;
   }
 
   header {
