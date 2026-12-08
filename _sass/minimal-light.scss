@@ -230,7 +230,7 @@ header {
 }
 
 section {
-  width: 800px; /* was 650px: more room for the main content */
+  width: 860px; /* was 650px: more room for the main content (max 900px, or raise .wrapper) */
   font-size: 16px; /* main text size, was 16px */
   float: right;
   padding-top: 4em;
