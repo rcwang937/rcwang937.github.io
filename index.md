@@ -29,3 +29,5 @@ Before Tsinghua, I earned an M.S. in Computational Data Science (MCDS) from [CMU
 - **[May 2026]** Graduated from Carnegie Mellon University (MCDS).
 
 {% include_relative _includes/publications.md %}
+
+{% include_relative _includes/miscellaneous.md %}
