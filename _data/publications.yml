@@ -1,0 +1,14 @@
+# Your publications, newest first. Each entry is one paper.
+# Available fields: title, authors, conference_short, conference, pdf, code, page, bibtex, image, notes, others
+# Remove a field you don't need. Put your own name in <strong>...</strong> to bold it.
+
+main:
+
+  - title: "SOTOPIA-ToM: Evaluating Privacy and Information Management in Multi-Agent Interaction with Theory of Mind"
+    authors: Yashwanth YS, <strong>Ruichen Wang</strong>, Shihua Zeng, Xuhui Zhou, Koichi Onoue, Vasudha Varadarajan, Maarten Sap
+    conference_short: COLM
+    conference: Conference on Language Modeling <strong>(COLM)</strong>, 2026.
+    pdf: https://openreview.net/pdf?id=OjKywMsIOh
+    page: https://openreview.net/forum?id=OjKywMsIOh
+    # code: https://github.com/...
+    # image: ./assets/img/sotopia-tom.png
