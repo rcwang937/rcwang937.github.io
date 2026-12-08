@@ -24,7 +24,7 @@ Before Tsinghua, I earned an M.S. in Computational Data Science (MCDS) from [CMU
   <dt>2024 – 2026</dt>
   <dd><strong>Carnegie Mellon University, </strong> Language Technologies Institute<br>Master of Computational Data Science (MCDS)</dd>
   <dt>2020 – 2024</dt>
-  <dd><strong>New York University, </strong> Courant Institute of Mathematical Sciences<br>B.A. in Computer Science (High Honors) and Mathematics, <em>magna cum laude</em></dd>
+  <dd><strong>New York University, </strong> Courant Institute of Mathematical Sciences<br>B.A. in Computer Science (High Honors) and B.A. in Mathematics, <em>magna cum laude</em></dd>
 </dl>
 
 ## News
