@@ -230,7 +230,7 @@ header {
 }
 
 section {
-  width: 750px; /* main content width, was 650px */
+  width: 700px; /* main content width, was 650px */
   margin-right: 40px; /* matches the space left of the photo, so both sides have equal margins */
   font-size: 16px; /* main text size, was 16px */
   float: right;
@@ -249,10 +249,10 @@ footer {
 
 // Larger sidebar: photo, name, position, email, and icons
 header {
-  h1 { font-size: 30px; }        /* name, was 28px */
-  position { font-size: 1.3rem; } /* was 1.1rem */
-  email { font-size: 14px; }      /* was 14px */
-  font-size: 17px;                /* affiliation line */
+  h1 { font-size: 26px; }        /* name */
+  position { font-size: 1.15rem; } /* "Ph.D. Student" */
+  email { font-size: 13px; }      /* email */
+  font-size: 15px;                /* "Tsinghua University" */
 
   .image.avatar img {
     width: 68%;                   /* photo, was 45% */
