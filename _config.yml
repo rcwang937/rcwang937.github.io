@@ -35,7 +35,7 @@ auto_dark_mode: true
 
 # Font
 # You may use this option to choose between Serif and Sans Serif fonts.
-font: "Sans Serif" # or "Serif"
+font: "Serif" # or "Sans Serif"
 
 # Google Analytics ID
 # Uncomment the line below and fill in your Google Analytics 4 measurement ID (G-XXXXXXXXXX) to enable it.
