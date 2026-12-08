@@ -7,7 +7,7 @@ chinese_name: 王睿宸
 
 Hi 👋! I am a first-year PhD student in the Department of Computer Science and Technology at [Tsinghua University](https://www.cs.tsinghua.edu.cn/csen/). I am interested in how AI agents can understand the people they interact with. My work focuses on **social reasoning in multi-agent LLM systems** and **reinforcement learning for social agents**.
 
-Before Tsinghua, I earned an M.S. in Computational Data Science (MCDS) from [CMU LTI](https://www.lti.cs.cmu.edu/), where I was fortunate to work with [Maarten Sap](https://maartensap.com/), [Yonatan Bisk](https://yonatanbisk.com/), and [Louis-Philippe Morency](https://www.cs.cmu.edu/~morency/) on theory of mind and social intelligence in language agents. I received my B.A. in Computer Science (High Honors) from [NYU Courant](https://courant.nyu.edu/dynamic/), working with [Davi Geiger](https://cs.nyu.edu/~geiger/) on computer vision, along with a B.A. in Mathematics.
+Before Tsinghua, I earned an M.S. in Computational Data Science (MCDS) from [CMU LTI](https://www.lti.cs.cmu.edu/), where I was fortunate to work with [Maarten Sap](https://maartensap.com/), [Yonatan Bisk](https://yonatanbisk.com/), and [Louis-Philippe Morency](https://www.cs.cmu.edu/~morency/) on theory of mind and social intelligence in language agents, and closely with PhD student [Leena Mathur](https://l-mathur.github.io/). I received my B.A. from [NYU Courant](https://courant.nyu.edu/dynamic/) with a double major in Computer Science (with High Honors) and Mathematics, and worked with [Davi Geiger](https://cs.nyu.edu/~geiger/) on computer vision.
 
 ## Research Interests
 
