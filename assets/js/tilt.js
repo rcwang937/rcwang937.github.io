@@ -8,6 +8,7 @@
 
   document.querySelectorAll(".image.avatar img, .robotera-photo img").forEach(function (el) {
     el.classList.add("tilt");
+    var scale = el.closest(".image.avatar") ? SCALE : 1;  // only enlarge the avatar
 
     el.addEventListener("mousemove", function (e) {
       var r = el.getBoundingClientRect();
@@ -16,7 +17,7 @@
       el.classList.add("is-tilting");
       el.style.transform =
         "perspective(600px) rotateX(" + (-y * MAX_TILT) + "deg) rotateY(" +
-        (x * MAX_TILT) + "deg) scale(" + SCALE + ")";
+        (x * MAX_TILT) + "deg) scale(" + scale + ")";
     });
 
     el.addEventListener("mouseleave", function () {
