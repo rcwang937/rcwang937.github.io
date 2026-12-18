@@ -6,10 +6,10 @@
   'use strict';
   const byId = id => document.getElementById(id);
   const places = [
-    {id:'college',name:'苏世民书院',type:'目的地',symbol:'院',coords:[116.32362,40.00630],keywords:'schwarzman college 书院',description:'停车后步行前往书院。标记为建筑位置，访客入口请按接待方指引。',query:'清华大学苏世民书院'},
-    {id:'pool',name:'陈明游泳馆',type:'停车参考地标',symbol:'P',coords:[116.32508,40.00630],keywords:'停车 游泳馆 pool parking',description:'在游泳馆附近寻找允许停放的空位，没有固定停车位置，计时收费。标记为游泳馆，不代表专用停车场或保证有空位。',query:'清华大学陈明游泳馆'},
-    {id:'northeast',name:'东北门',type:'入校校门',symbol:'门',coords:[116.3293306,40.0080047],keywords:'东北门 northeast gate',description:'车辆提前报备后，直接刷身份证入校，再前往陈明游泳馆附近。',query:'清华大学东北门'},
-    {id:'south',name:'南门',type:'入校校门',symbol:'门',coords:[116.3226948,39.9933456],keywords:'南门 south gate',description:'车辆提前报备后，直接刷身份证入校。校内车速限速，驾车约 10 分钟到陈明游泳馆附近寻找空位停车。',query:'清华大学南门'}
+    {id:'college',name:'苏世民书院',type:'目的地',symbol:'院',coords:[116.32362,40.00630],description:'停车后步行前往书院。标记为建筑位置，访客入口请按接待方指引。',query:'清华大学苏世民书院'},
+    {id:'pool',name:'陈明游泳馆',type:'停车参考地标',symbol:'P',coords:[116.32508,40.00630],description:'在游泳馆附近寻找允许停放的空位，没有固定停车位置，计时收费。标记为游泳馆。',query:'清华大学陈明游泳馆'},
+    {id:'northeast',name:'东北门',type:'入校校门',symbol:'门',coords:[116.3293306,40.0080047],description:'车辆提前报备后，直接刷身份证入校，再前往陈明游泳馆附近。',query:'清华大学东北门'},
+    {id:'south',name:'南门',type:'入校校门',symbol:'门',coords:[116.3226948,39.9933456],description:'车辆提前报备后，直接刷身份证入校。校内车速限速，驾车约 10 分钟到陈明游泳馆附近寻找空位停车。',query:'清华大学南门'}
   ];
   let map;
   const markers = new Map();
@@ -18,7 +18,8 @@
     if (!map) return;
     const bounds = new maplibregl.LngLatBounds();
     places.filter(p => ids.includes(p.id)).forEach(p => bounds.extend(p.coords));
-    map.fitBounds(bounds, {padding:{top:85,bottom:70,left:65,right:65},maxZoom:16.6,duration:reduceMotion?0:550});
+    const compact = map.getContainer().clientWidth <= 760;
+    map.fitBounds(bounds, {padding:compact?{top:65,bottom:85,left:45,right:45}:{top:85,bottom:80,left:65,right:65},maxZoom:16.6,duration:reduceMotion?0:550});
   }
   function select(id, move=true) {
     const p=places.find(p=>p.id===id);
@@ -35,12 +36,6 @@
     const dot=document.createElement('span');dot.className='place-dot '+p.id;dot.setAttribute('aria-hidden','true');
     b.append(dot,document.createTextNode(p.name));b.addEventListener('click',()=>select(p.id));byId('places').append(b);
   });
-  byId('search').addEventListener('input',e=>{
-    const q=e.target.value.trim().toLowerCase();let count=0;
-    places.forEach(p=>{const visible=(p.name+' '+p.keywords).toLowerCase().includes(q);document.querySelector('[data-id="'+p.id+'"]').hidden=!visible;if(visible)count++;});
-    byId('no-results').hidden=count>0;
-  });
-  byId('search').addEventListener('keydown',e=>{if(e.key==='Enter'){const first=document.querySelector('.place-button:not([hidden])');if(first)first.click();}});
   byId('gate').addEventListener('change',e=>{
     const gate=places.find(p=>p.id===e.target.value);
     const longerDrive=gate.id!=='northeast';
@@ -58,7 +53,7 @@
       if(!response.ok)throw new Error('Map data unavailable');
       const geojson=await response.json();
       const kind=k=>['==',['get','kind'],k];
-      map=new maplibregl.Map({container:'map',center:[116.3255,40.003],zoom:15.4,minZoom:14,maxZoom:19,maxBounds:[[116.309,39.988],[116.341,40.019]],attributionControl:false,style:{version:8,sources:{campus:{type:'geojson',data:geojson}},layers:[
+      map=new maplibregl.Map({container:'map',center:[116.3255,40.003],zoom:14,minZoom:11,maxZoom:19,attributionControl:false,style:{version:8,sources:{campus:{type:'geojson',data:geojson}},layers:[
         {id:'background',type:'background',paint:{'background-color':'#f1f2ed'}},
         {id:'green',type:'fill',source:'campus',filter:kind('green'),paint:{'fill-color':'#dbe7d0','fill-outline-color':'#d2dfc8'}},
         {id:'water',type:'fill',source:'campus',filter:['all',kind('water'),['==',['geometry-type'],'Polygon']],paint:{'fill-color':'#c6e1e9'}},
@@ -72,6 +67,7 @@
       map.addControl(new maplibregl.ScaleControl({unit:'metric'}),'bottom-left');
       map.addControl(new maplibregl.AttributionControl({compact:true,customAttribution:'<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a>'}));
       map.on('error',()=>{byId('map-status').hidden=false;byId('map-status').textContent='地图加载异常，请刷新重试。到访说明仍可查看。';});
+      map.on('resize',()=>fit());
       map.on('load',()=>{
         byId('map-status').hidden=true;
         const labelNames=new Set(['紫荆操场','北体育馆','中央主楼','东大操场','新清华学堂','清华大学艺术博物馆','紫荆路','学堂路','至善路','日新路','荷清路','清华东路']);

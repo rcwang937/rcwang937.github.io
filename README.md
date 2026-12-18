@@ -18,6 +18,30 @@ Built with Jekyll and the [Minimal Light](https://github.com/yaoyao-liu/minimal-
 
 Use lowercase file names (`photo.jpg`, not `photo.JPG`): GitHub's servers treat them as different files.
 
+## Schwarzman College visitor guide
+
+The standalone Chinese visitor guide is at `/schwarzman-visit/`. Edit
+`schwarzman-visit.html` for the text, `assets/css/schwarzman-visit.css` for styling,
+and `assets/js/schwarzman-map.js` for map interactions and points of interest.
+It has no link from the academic homepage and uses its own layout and styles.
+
+The map-first interface adapts the interaction pattern of
+[Campus Maps](https://github.com/chriscerie/campus-maps). It uses locally vendored
+MapLibre GL JS 5.6.1 instead of Mapbox, with no token, backend, or live tile requests.
+The original project's accounts, comments, and moderation features are not included.
+
+`assets/data/tsinghua-campus.geojson` contains actual OpenStreetMap roads, buildings,
+water and green areas. Data is WGS84, downloaded on 2026-12-15 from the OSM API
+for bounds `116.315,39.993,116.334,40.014`, and distributed under ODbL 1.0.
+Keep the visible OpenStreetMap attribution. See `assets/data/README.md` for sources.
+Markers identify buildings and gates, not confirmed visitor doors or reserved parking.
+There is no turn-by-turn route overlay; the sidebar provides the visit sequence.
+Travel times are planning estimates, not measured or live navigation results.
+
+Two photo placeholders remain under “认路照片”: the parking surroundings and the
+confirmed college visitor entrance. Put photos under `assets/img/schwarzman/`
+and replace the `.photo-placeholder` elements with images and descriptive alt text.
+
 ## Preview locally
 
 ```bash
